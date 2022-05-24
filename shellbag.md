@@ -1,7 +1,7 @@
 Explorer
 previewing files 
 changed icons
-change dates ascending order
+change dates in ascending order
 
 The first and last time a user accessed a folder
 
@@ -18,7 +18,7 @@ all mru list will end with four bytes
 
 7 zip docent get recorded
 
-microsfot windows swwi
+microsoft windows swwi
 folder zero > number 10 > number 1 > number 1
 mft entry number will be the same regardless of folder name change
 
@@ -26,7 +26,7 @@ target timestamp
 last access time
 child bags
  - short name and long name in details
-shill tag
+shell tag
 type of os
 filesystem like ntfs
 mft entry and sequels determine each file/folder in the filesystem with unique entry numbers
